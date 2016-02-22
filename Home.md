@@ -25,9 +25,9 @@
 - POST /subscribe/payments/again
   - Iamport::sbcr_again
 - POST /subscribe/payments/schedule
-  - `없음`
+  - `없어서 추가` => Iamport::sbcr_schedule($data)
 - POST /subscribe/payments/unschedule
-  - `없음`
+  - `없어서 추가` => Iamport::sbcr_unschedule($data)
 
 ### subscribe.customer : subscribe확장기능. 구매자 빌키 관리
 - DELETE /subscribe/customers/{customer_uid}
