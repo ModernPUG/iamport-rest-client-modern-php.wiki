@@ -31,8 +31,8 @@
 
 ### subscribe.customer : subscribe확장기능. 구매자 빌키 관리
 - DELETE /subscribe/customers/{customer_uid}
-  - `없음`
+  - `없어서 추가` => Iamport::delete_subscribe_customers($customer_uid)
 - GET /subscribe/customers/{customer_uid}
-  - `없음`
+  - `없어서 추가` => Iamport::get_subscribe_customers($customer_uid)
 - POST /subscribe/customers/{customer_uid}
-  - `없음`
+  - `없어서 추가` => Iamport::post_subscribe_customers($customer_uid, $data)
