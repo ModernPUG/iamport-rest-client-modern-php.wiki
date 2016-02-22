@@ -15,9 +15,9 @@
 
 ### payments.validation : payments확장기능. 결제될 내역에 대한 사전정보 등록&검증
 - POST /payments/prepare
-  - `없음`
+  - `없어서 추가` => Iamport::preparePayment($data)
 - GET /payments/prepare/{merchant_uid}
-  - `없음`
+  - `없어서 추가` => Iamport::getPreparePayment($merchant_uid)
 
 ### subscribe : ActiveX없는 간편결제, 정기 예약 결제 기능
 - POST /subscribe/payments/onetime
