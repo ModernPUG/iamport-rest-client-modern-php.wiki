@@ -9,8 +9,7 @@
 - GET /payments/find/{merchant_uid}
   - Iamport::findByMerchantUID
 - GET /payments/status/{payment_status}
-  - `없음`
-  - 추가 => Iamport::getPaymentStatus
+  - `없어서 추가` => Iamport::getPaymentStatus
 - POST /payments/cancel
   - Iamport::cancel
 
